@@ -1,0 +1,77 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.nutrigoAside div{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    
+}
+.nutrigoAside h3{
+    color: #8A8C90;
+}
+.asidediv h3{
+ color: black;
+}
+.nutrigoAside div{
+display: flex;
+align-items: center;
+}
+.homeHeader{
+    display: flex;
+    justify-content: center;
+    gap: 380px;
+}
+.homeHeader div{
+align-items: center;
+display: flex;
+gap: 10px;
+ 
+}
+.homeHeader h2{
+ font-size: 22px;
+}
+.homeHeader p {
+color: #8A8C90;
+}
+.homeBtn{
+  background-color: #C2E66E;
+  width: 104px;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+}
+.FeaturedSection{
+    display: flex;
+    justify-content: center;
+    gap: 800px;
+}
+.LunchBtn{
+    border: none;
+    background-color: #FFCB65;
+    color: #52545B;
+}
+.faStar{
+    color: #FFCB65;
+}
+.starText{
+    align-items: center;
+    display: flex;
+    display: 10px;
+}
+.ricesection{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.ricesection img{
+    width: 298px;
+    height: 298px;
+}
+.ricesection h2{
+    width: 302px;
+    font-size: 22px;
+}
